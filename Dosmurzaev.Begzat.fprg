@@ -1,0 +1,39 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="8-misal"/>
+        <attribute name="authors" value="user"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-19 03:19:13 "/>
+        <attribute name="created" value="dXNlcjtESUdJVEFMX1VaOzIwMjYtMTItMDU7IjAzOjQzOjQ0ICI7MjQxOA=="/>
+        <attribute name="edited" value="dXNlcjtESUdJVEFMX1VaOzIwMjYtMTItMDU7IjAzOjQ5OjI0ICI7MTsyNTMw"/>
+        <attribute name="edited" value="OEp1cDE7RElHSVRBTF9VWjsyMDI2LTEyLTE5OyIwMzoxOToxMyAiOzE7MjQ5MQ=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="i, a" type="Integer" array="False" size=""/>
+            <declare name="soraw" type="String" array="False" size=""/>
+            <assign variable="a" expression="8"/>
+            <assign variable="soraw" expression="&quot;awa&quot;"/>
+            <while expression="soraw=&quot;awa&quot;">
+                <output expression="&quot;San kiritin (1-10)&quot;" newline="True"/>
+                <input variable="i"/>
+                <while expression="i!=a">
+                    <if expression="i&gt;a">
+                        <then>
+                            <output expression="&quot;Qate.kishilew san kiritin:&quot;" newline="True"/>
+                        </then>
+                        <else>
+                            <output expression="&quot;Qate.ulkenlew san kiritin:&quot;" newline="True"/>
+                        </else>
+                    </if>
+                    <input variable="i"/>
+                </while>
+                <output expression="&quot;Siz uttiniz&quot;" newline="True"/>
+                <output expression="&quot;Jane oynawdi qaleysizbe(awa/yaq):&quot;" newline="True"/>
+                <input variable="soraw"/>
+            </while>
+        </body>
+    </function>
+</flowgorithm>
